@@ -46,8 +46,8 @@
     "react-helmet-async": "^2.0.5",
     "react-idle-timer": "^5.7.2",
     "react-redux": "^8.1.0",
-    "react-router": "^6.4.3",
-    "react-router-dom": "^6.4.3",
+    "react-router": "^7.18.7",
+    "react-router-dom": "^7.18.7",
     "recharts": "^2.15.1",
     "tinycolor2": "^1.4.2",
     "typescript-eslint": "^8.41.0",
@@ -99,6 +99,14 @@
     "vite-plugin-svgr": "^2.4.0",
     "vite-tsconfig-paths": "^4.0.5",
     "vitest": "^0.28.4"
+  },
+  "overrides": {
+    "eslint-plugin-sonarjs": {
+      "minimatch@10.0.1": "^11.0.8",
+      "@typescript-eslint/typescript-estree": {
+        "minimatch": "^11.0.8"
+      }
+    }
   },
   "lint-staged": {
     "*.+(js|jsx|ts|tsx)": "eslint --fix",
